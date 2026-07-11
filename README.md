@@ -1,12 +1,6 @@
 <h1 align="center">Hi 👋, I'm Jordan Yip</h1>
 <h3 align="center">A passionate frontend developer from Hong Kong</h3>
 
-- 🔭 I’m currently working on [DB Media](https://www.investbrother.com/)
-
-- 🌱 I’m currently learning **Java, PHP**
-
-- 🔭 I worked on **Avatech**
-
 - 👨‍💻 All of my projects are available at [https://zeroyip175.github.io/profile/](https://zeroyip175.github.io/profile/)
 
 - 📫 How to reach me **jordanyip2020@gmail.com**
